@@ -20,7 +20,6 @@ Use this index before following any operational instruction in this directory.
 | [`MAINNET_LAUNCH.md`](MAINNET_LAUNCH.md) | Historical first-deploy runbook. Do not use as live deployment identity. |
 | [`KEY_ROTATION.md`](KEY_ROTATION.md) | Historical superseded redeploy/key-rotation plan for the retired Alex Bot key. Do not execute as current signer-rotation procedure — that is [`SIGNER_ROTATION.md`](SIGNER_ROTATION.md). |
 | [`v0.16-spec.md`](v0.16-spec.md) | Historical architecture/spec baseline for the self-custody rewrite. |
-| [`SECURITY_AUDIT_2026_05_31.md`](SECURITY_AUDIT_2026_05_31.md) | Historical companion audit. Some findings are fixed in current code; verify against source and `CURRENT_DEPLOYMENT.md`. |
 | [`turf-vault-deploy-cost.html`](turf-vault-deploy-cost.html) | Historical generated deployment-cost map. Use for cost intuition, not live instruction names or current authority facts. |
 
 ## Agent Rules
